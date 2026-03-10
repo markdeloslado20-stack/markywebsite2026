@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/1ed6d1aa5e.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <style>
+.carousel {
+  margin: 50px auto;
+  width: 90%;
+  overflow: hidden;
+  border: 2px solid goldenrod;
+}
+
+.group {
+  display: flex;
+  gap: 1em;
+  animation: scroll 20s linear infinite;
+}
+
+.card {
+  flex: 0 0 300px;
+  height: 200px;
+  border-radius: 0.5em;
+  overflow: hidden;
+}
+
+.card iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+    </style>
+</head>
+<body>
+  <img src="befb8ace0162fe2ca86ec0426ce06940.gif" alt="cute anime gif" class="gify">
+
+<input type="checkbox" id="check">
+<label for="check">
+  <i class="fas fa-bars" id="btn"></i>
+  <i class="fas fa-times" id="cancel"></i>
+</label>
+
+<!--YUNG MGA LINKS SA LOOB NG SIDEBAR MAS MAGANDA NA YUNG KULAY KAPAG NA HOVER-->
+<div class="sidebar">
+  <header>My Website</header>
+  <ul>
+    <li><a href="#home"><i class="fa-solid fa-house"></i>Home</a></li>
+    <li><a href="#about"><i class="fa-solid fa-circle-user"></i>About</a></li>
+    <li><a href="#skills"><i class="fa-solid fa-book"></i>Skills</a></li>
+    <li><a href="#portfolio"><i class="fa-solid fa-folder-open"></i>Portfolio</a></li>
+    <li><a href="#contact"><i class="fa-solid fa-phone"></i>Contacts</a></li>
+  </ul>
+</div>
+
+<section id="home">
+  <div class="MYNAME">
+    <img src="ZPIC.jfif" alt="MYPFP" id="MYPFP">
+  </div>
+  <div class="container">
+    <h1 class="name">Hello I'm Mark Adrian!</h1>
+  </div>
+
+  <!--ITO UNG PARANG ARROW NA HITNS PARA MAPAKITA NA SCROLLABLE(wala lang pang deisgn lang hehe)-->
+  <div class="scroll-hint">
+    <i class="fa-solid fa-chevron-down"></i>
+  </div>
+</section>
+
+<section id="about">
+  <img src="ZPIC3.jpg" alt="LAPTOP" style="width: 40%; height: 100%; float: right; border-radius: 0 0 0 25px;">
+  <div class="aboutme1">
+    <h2>About Me</h2>
+    <p class="aboutme2">
+      I'm Mark Adrian Delos Lado, a Senior High School student from San Nicholas 3 in Bacoor City, Cavite.
+      <br><br>
+      📍 Camella East, San Nicolas 2<br>
+      🎂 December 19, 2007 <br>
+      🎥 Click The Button To Watch My Video About "A Day In My Life As An ICT Programming Student"
+    </p>
+  </div>
+</section>
+
+<div class="between">It Often Takes Risk To Reach For The Top</div>
+
+<!--Nag dagdag ako ng mga tags ng mga skills sa ilalim ng paragraph para wala lang, mas maagnda lang kasi tingnan-->
+<section id="skills">
+  <div class="myskills">
+    <h2>My Skills</h2>
+    <p>Web Development: HyperText Markup Language (HTML), JavaScript, &amp; Cascading Style Sheet (CSS)</p>
+    <p style="margin-top: 12px;">Other Technology Skills: Basic Computer System Servicing, PowerPoint, Excel, Word Processor, Photo Editing, Video Editing, and Basic Cybersecurity.</p>
+    <div class="skill-tags">
+      <span class="skill-tag">HTML</span>
+      <span class="skill-tag">JavaScript</span>
+      <span class="skill-tag">CSS</span>
+      <span class="skill-tag">Photo Editing</span>
+      <span class="skill-tag">Video Editing</span>
+      <span class="skill-tag">Excel</span>
+      <span class="skill-tag">PowerPoint</span>
+      <span class="skill-tag">Cybersecurity</span>
+    </div>
+  </div>
+  <img src="ZPIC4.jpg" alt="BG" style="float: left; width: 40%; height: 100%; border-radius: 0 25px 0 0;">
+</section>
+
+<!--YunG hover ng images was gold na siya hindi na plain na gold lang-->
+<section id="portfolio">
+  <h2>MY WORKS</h2>
+  <div class="gallery">
+    <div class="img-box"><a href="class sched.png" target="_blank"><img src="class sched.png" alt="My Work 1"></a></div>
+    <div class="img-box"><a href="helloworld.png" target="_blank"><img src="helloworld.png" alt="My Work 2"></a></div>
+    <div class="img-box"><a href="lab exam.png" target="_blank"><img src="lab exam.png" alt="My Work 3"></a></div>
+    <div class="img-box"><a href="PLACE ORDER.png" target="_blank"><img src="PLACE ORDER.png" alt="My Work 4"></a></div>
+    <div class="img-box"><a href="QUOTE.png" target="_blank"><img src="QUOTE.png" alt="My Work 5"></a></div>
+    <div class="img-box"><a href="RESUMEDELOSLADO.png" target="_blank"><img src="RESUMEDELOSLADO.png" alt="My Work 6"></a></div>
+    <div class="img-box"><a href="PT2.png" target="_blank"><img src="PT2.png" alt="My Work 7"></a></div>
+    <div class="img-box"><a href="PT3.JPG" target="_blank"><img src="PT3.JPG" alt="My Work 8"></a></div>
+    <div class="img-box"><a href="PT4.png" target="_blank"><img src="PT4.png" alt="My Work 9"></a></div>
+    <div class="img-box"><a href="DELOS LADO LE1.png" target="_blank"><img src="DELOS LADO LE1.png" alt="My Work 10"></a></div>
+    <div class="img-box"><a href="PT 1-A DELOS LADO.png" target="_blank"><img src="PT 1-A DELOS LADO.png" alt="My Work 11"></a></div>
+    <div class="img-box"><a href="PT 1-B DELOS LADO.png" target="_blank"><img src="PT 1-B DELOS LADO.png" alt="My Work 12"></a></div>
+    <div class="img-box"><a href="PT 1-C DELOS LADO.png" target="_blank"><img src="PT 1-C DELOS LADO.png" alt="My Work 13"></a></div>
+    <div class="img-box"><a href="ACTIVITY.png" target="_blank"><img src="ACTIVITY.png" alt="My Work 14"></a></div>
+    <div class="img-box"><a href="AUTOMATIC.png" target="_blank"><img src="AUTOMATIC.png" alt="My Work 15"></a></div>
+    <div class="img-box"><a href="PT3 GRADES LORENO,DELOS LADO.png" target="_blank"><img src="PT3 GRADES LORENO,DELOS LADO.png" alt="My Work "></a></div>
+    <div class="img-box"><a href="PT4LORENO DELOSLADO array.png" target="_blank"><img src="PT4LORENO DELOSLADO array.png" alt="My Work "></a></div>
+    <div class="img-box"><a href="PT5LORENO DELOS LADO.png" target="_blank"><img src="PT5LORENO DELOS LADO.png" alt="My Work "></a></div>
+    <div class="img-box"><a href="PT6DELOSLADOLO.png" target="_blank"><img src="PT6DELOSLADOLO.png" alt="My Work "></a></div>
+    <div class="img-box"><a href="PT7DELOSLADO FI.png" target="_blank"><img src="PT7DELOSLADO Mthurs.png" alt="My Work "></a></div>
+    <div class="img-box"><a href="PT8DELOSLADOWDW.png" target="_blank"><img src="PT8DELOSLADOWDW.png" alt="My Work "></a></div>
+    <div class="img-box"><a href="PT9DELOSLADOLOOP.jpg" target="_blank"><img src="PT9DELOSLADOLOOP.jpg" alt="My Work "></a></div>
+  </div>
+  <hr>
+  <!--NAGLAGAY ME NG VIDEO NA NAGSSLIDE SHOWW, YUNG AUTOPLAY MUTED means magpe play ang video pero muted while nag sslide sha-->
+<div class="carousel">
+  <div class="group">
+    
+    <div class="card">
+      <iframe src="https://drive.google.com/file/d/1A6woCTuOJdQqeEMScHFs7-fXHDWjejvt/preview" allow="autoplay"></iframe>
+    </div>
+
+    <div class="card">
+      <iframe src="https://drive.google.com/file/d/1BBzOOsKN1RoCKVC3LhONslH4gg_VfjzJ/preview"></iframe>
+    </div>
+
+    <div class="card">
+      <iframe src="https://drive.google.com/file/d/1sQPDHNq3fJlXUydCETG3GRi9KD6KmjxI/preview"></iframe>
+    </div>
+
+    <div class="card">
+      <iframe src="https://drive.google.com/file/d/1XTV-AEHbmK_KjA6tpLUXLVOstd2Wn41S/preview"></iframe>
+    </div>
+
+    <!-- DUPLICATE FOR SMOOTH LOOP -->
+    <div class="card">
+      <iframe src="https://drive.google.com/file/d/1A6woCTuOJdQqeEMScHFs7-fXHDWjejvt/preview"></iframe>
+    </div>
+
+    <div class="card">
+      <iframe src="https://drive.google.com/file/d/1BBzOOsKN1RoCKVC3LhONslH4gg_VfjzJ/preview"></iframe>
+    </div>
+
+    <div class="card">
+      <iframe src="https://drive.google.com/file/d/1sQPDHNq3fJlXUydCETG3GRi9KD6KmjxI/preview"></iframe>
+    </div>
+
+    <div class="card">
+      <iframe src="https://drive.google.com/file/d/1XTV-AEHbmK_KjA6tpLUXLVOstd2Wn41S/preview"></iframe>
+    </div>
+
+  </div>
+</div>
+  <button id="buttonRevised1" style="margin-left: 50%;"><a href="https://drive.google.com/drive/folders/1SU8mXt2WoXsXvEVLPZ6FYlCB9tLzi6Zy?usp=sharing" target="_blank">FULL VIDEOS</a></button>
+</div>
+<hr><br><br>
+  
+  <div class="revisions-of-website">
+  <h3 style="text-align: center; font-size: xx-large;">MY REVISIONS</h3>
+    <br>
+    <button id="buttonRevised1" onclick="document.getElementById('revised').style.display='block'">Show Changes
+    </button>
+    <button id="buttonRevised2" onclick="document.getElementById('revised').style.display='none'">Hide The Revisions
+    </button>
+    <br><br>
+  
+  <p id="revised">
+    <span class="TP">Home —</span> added a subtle dark overlay so the text is easier to read, gold cursor on the typing animation, profile hover glow is now gold-tinted, and a little bouncing arrow at the bottom to hint scrolling <br><br>
+    <span class="TP">About & Skills —</span> added a gold underline to the headings and a soft box shadow to the cards and I added a video <br><br>
+    <span class="TP">Sidebar —</span> nav links now turn gold on hover <br><br>
+    <span class="TP">Skills —</span> added small pill-shaped skill tags below the text <br><br>
+    <span class="TP">Portfolio —</span> hover glow is now gold instead of plain gold (more consistent), I added more works of recent tasks, and I put a sliding videos for more designs.<br><br>
+    <span class="TP">Contact —</span> changed the plain text to styled cards with icons, similar to your portfolio hover effect <br><br>
+    <span class="TP">Footer —</span> darker background with a subtle gold top border <br><br>
+    <span class="TP">Bug fix —</span> sidebar now closes automatically when you click a nav link <br><br>
+  </p>
+</div>
+</section>
+
+<!--Yung contact ginawa ko nalang na mas maganda yung texts and may mga icon na din tulad nung sa Phone number etc.-->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="contact-cards">
+    <div class="contact-card">
+      <i class="fa-solid fa-envelope"></i>
+      <div class="c-label">Email</div>
+      <div class="c-value"><a href="mailto:markdeloslado474@gmail.com">markdeloslado474@gmail.com</a></div>
+    </div>
+    <div class="contact-card">
+      <i class="fa-solid fa-phone"></i>
+      <div class="c-label">Phone</div>
+      <div class="c-value">+63 994 882 6498</div>
+    </div>
+    <div class="contact-card">
+      <i class="fa-brands fa-facebook"></i>
+      <div class="c-label">Facebook</div>
+      <div class="c-value"><a href="https://www.facebook.com/deloslado.markadrian.5" target="_blank">Deloslado Markadrian</a></div>
+    </div>
+  </div>
+</section>
+
+<!--I added darker background with a subtle gold top border and yung span ng 2025 ginawa kong 2026-->
+<footer>© <span>2026</span> Mark Adrian R. Delos Lado. All rights reserved.</footer>
+<script src="script.js"></script>
+</body>
+</html>
